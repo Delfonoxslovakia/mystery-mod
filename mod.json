@@ -1,0 +1,23 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "delfonoxslovakia.mysterious",
+	"name": "???",
+	"version": "v1.0.0",
+	"developer": "DelfonoxSlovakia",
+	"description": "???",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"resources": {
+		"files": [
+			"resources/*.mp3",
+			"resources/*.png"
+		]
+	}
+}
